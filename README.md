@@ -7,9 +7,3 @@ I build tests that show whether AI-converted code behaves like the original.
 My older Java and Cloud Foundry repos, from 2010 to 2019, are under Repositories.
 
 More at [rohitkelapure.com](https://www.rohitkelapure.com).
-
-
-
-
-
-
